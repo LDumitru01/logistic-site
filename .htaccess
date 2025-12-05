@@ -1,0 +1,9 @@
+RewriteEngine On
+
+# Permite accesarea /admin în loc de /admin.php
+RewriteRule ^admin$ admin.php [L]
+
+# Pentru alte rute, dacă vrei să permiți URL-uri curate
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.+)$ $1.php [L]

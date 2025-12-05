@@ -8,6 +8,7 @@ require_once 'config.php';
 <?php include 'home-hero.php'; ?>
 
 <?php include 'about-me.php'; ?>
+<?php include 'contact.php'; ?>
 
 <?php //include 'home-benefits.php'; ?>
 
